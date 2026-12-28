@@ -2,7 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://juanmeron.com/</loc>
-        <lastmod>2025-06-14</lastmod>
         <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://juanmeron.com/es/</loc>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://juanmeron.com/games/slime-attack/</loc>
     </url>
 </urlset>
