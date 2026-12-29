@@ -225,6 +225,69 @@ body:has(.game-dialog[open]) { overflow: hidden; }
     .speech p{font-size:15px;padding:15px}
     .site-footer nav{gap:6px}
 }
+
+/* Standalone pages */
+.standalone {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+}
+.error-page {
+    display: grid;
+    flex: 1;
+    place-items: center;
+    padding-block: clamp(40px, 8vh, 104px);
+    text-align: center;
+    background: radial-gradient(ellipse at 50% 40%, #50387d44, transparent 65%);
+}
+.error-code {
+    color: var(--lime);
+    font: 850 clamp(96px, 26vw, 240px)/.9 var(--title);
+    letter-spacing: -.02em;
+}
+.error-page h1, .document h1 {
+    font-size: clamp(36px, 7vw, 64px);
+    margin: 0;
+}
+.error-page h1 { margin-top: 20px; }
+.error-message {
+    max-width: 46ch;
+    margin: 14px auto 28px;
+    color: var(--muted);
+}
+.document {
+    max-width: 760px;
+    padding-block: clamp(42px, 7vw, 88px);
+    overflow-wrap: anywhere;
+}
+.document-header {
+    display: grid;
+    gap: 8px;
+    padding-bottom: 24px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+}
+.document-app {
+    color: var(--purple);
+    font: 700 18px var(--title);
+}
+.document :is(h2, h3, h4) {
+    font-family: var(--title);
+    margin: 1.4em 0 .45em;
+}
+.document h2 { font-size: clamp(24px, 4vw, 34px); }
+.document h2::after { content: none; }
+.document h3 { font-size: 22px; }
+.document h4 { font-size: 18px; }
+.document :is(p, li) + :is(p, li), .document p + ul { margin-top: .65em; }
+.document ul { padding-inline-start: 1.5em; }
+.document li::marker { color: var(--purple); }
+.document a {
+    color: var(--lime);
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+
 @media(prefers-reduced-motion:reduce){
     :root{scroll-behavior:auto}
     :is(.stats>a,.game,.video-card,.cards>a):is(:hover,:focus-within)::before{

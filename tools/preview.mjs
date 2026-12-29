@@ -1,24 +1,34 @@
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
-import { stat } from 'node:fs/promises';
+import { access, stat } from 'node:fs/promises';
 import { extname } from 'node:path';
 
 const types = {
     '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
     '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png',
     '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2',
-    '.wasm': 'application/wasm', '.ico': 'image/x-icon'
+    '.wasm': 'application/wasm', '.ico': 'image/x-icon',
+    '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml'
 };
+const publicPath = /^\/(?:index\.html|404\.html|(?:hora-lavadora|space-hopper)\/privacy-policy\.html|(?:es|css|img|js|data|games|slime-attack-youtube-playables)\/[\w./-]+)$/;
+const serveBuild = process.argv.includes('--dist');
+const root = new URL(serveBuild ? '../dist/' : '../', import.meta.url);
+const allowedPath = serveBuild ? /^\/[\w./-]+$/ : publicPath;
+const notFound = new URL('404.html', root);
+if (serveBuild) await access(notFound);
+
 const server = createServer(async (req, res) => {
     let path = new URL(req.url, 'http://127.0.0.1').pathname;
     if (path.endsWith('/')) path += 'index.html';
-    const file = new URL('..' + path, import.meta.url);
-    if (!/^\/(?:index\.html$|(?:es|css|img|js|data|games|slime-attack-youtube-playables)\/[\w./-]+$)/.test(path)
+    let file = new URL('.' + path, root);
+    let status = 200;
+    if (!allowedPath.test(path) || !file.href.startsWith(root.href)
         || !(await stat(file).catch(() => null))?.isFile()) {
-        res.writeHead(404).end();
-        return;
+        path = '/404.html';
+        file = notFound;
+        status = 404;
     }
-    res.writeHead(200, {
+    res.writeHead(status, {
         'Content-Type': types[extname(path)] || 'application/octet-stream',
         'Cache-Control': 'no-store'
     });

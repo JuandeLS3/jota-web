@@ -8,6 +8,7 @@
     const retry = player.querySelector('[data-retry]');
     const fullscreen = player.querySelector('[data-fullscreen]');
     const back = player.querySelector('[data-back-link]');
+    const home = document.querySelector('[data-player-home]');
     const params = new URLSearchParams(location.search);
     const isSpanish = params.get('lang') === 'es';
     const game = player.dataset.game;
@@ -38,7 +39,10 @@
     retry.textContent = text.retry;
     fullscreen.textContent = text.fullscreen;
     back.textContent = text.back;
-    if (isSpanish) back.href = '../../es/#work';
+    if (isSpanish) {
+        home.href = '/es/';
+        back.href = '/es/#work';
+    }
 
     retry.addEventListener('click', () => location.reload());
     fullscreen.addEventListener('click', () => {
@@ -55,17 +59,19 @@
     }
 
     const build = new URL(player.dataset.build, location.href).href;
+    const buildSuffix = player.dataset.buildSuffix || '';
     const loader = document.createElement('script');
     loader.src = `${build}.loader.js`;
     loader.onerror = () => showError(`Could not load ${loader.src}`);
     loader.onload = async () => {
         try {
             window.unityGameInstance = await window.createUnityInstance(canvas, {
-                dataUrl: `${build}.data`,
-                frameworkUrl: `${build}.framework.js`,
-                codeUrl: `${build}.wasm`,
+                dataUrl: `${build}.data${buildSuffix}`,
+                frameworkUrl: `${build}.framework.js${buildSuffix}`,
+                codeUrl: `${build}.wasm${buildSuffix}`,
                 streamingAssetsUrl: new URL('../StreamingAssets/', build).href,
-                companyName: 'Juan Meron',
+                fullscreenElementID: screen.id,
+                companyName: player.dataset.company || 'Juan Meron',
                 productName: player.dataset.product,
                 productVersion: player.dataset.version,
                 devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),

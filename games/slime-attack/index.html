@@ -7,27 +7,35 @@
     <meta name="description" content="Play Slime Attack, a Unity game by Juan Merón, in your browser.">
     <title>Slime Attack | Juan Merón</title>
     <link rel="canonical" href="https://juanmeron.com/games/slime-attack/">
-    <link rel="icon" href="../../img/favicon_2.png" type="image/png">
+    <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../css/creator.css">
     <link rel="stylesheet" href="../../css/webgl-player.css">
     <script defer src="playables-standalone.js"></script>
     <script defer src="../../js/webgl-player.js"></script>
 </head>
 <body>
+    <header class="top">
+        <div class="wrap bar">
+            <a class="brand" href="/" data-player-home><img src="/img/avatar.png" alt="">Juan Merón</a>
+        </div>
+    </header>
     <main class="player" data-webgl-player data-build="../../slime-attack-youtube-playables/Build/SlimeAttack"
         data-game="Slime Attack" data-product="SlimeAttack" data-version="1.0.0">
         <header class="player-header">
-            <a href="../../#work" data-back-link>← Back to games</a>
             <h1>Slime Attack</h1>
-            <button type="button" class="fullscreen" data-fullscreen hidden>Fullscreen</button>
+            <button type="button" class="button primary fullscreen" data-fullscreen hidden>Fullscreen</button>
         </header>
-        <div class="game-screen">
+        <div class="game-screen" id="game-screen">
             <canvas id="unity-canvas" tabindex="0" aria-label="Slime Attack"></canvas>
             <div class="game-status" data-game-status>
                 <p role="status" data-message>Loading Slime Attack…</p>
                 <progress max="1" value="0" aria-label="Loading progress"></progress>
-                <button type="button" data-retry hidden>Try again</button>
+                <button type="button" class="button primary" data-retry hidden>Try again</button>
             </div>
             <noscript><p class="game-status">Enable JavaScript to play Slime Attack. / Activa JavaScript para jugar a Slime Attack.</p></noscript>
+        </div>
+        <div class="player-footer">
+            <a class="button" href="/#work" data-back-link>← Back to games</a>
         </div>
     </main>
 </body>
