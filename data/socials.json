@@ -1,0 +1,32 @@
+[
+    {
+        "name": "YouTube",
+        "value": 23000,
+        "icon": "/img/social-youtube.svg",
+        "url": "https://www.youtube.com/@JuanMeron",
+        "label": {
+            "es": "Suscriptores en YouTube",
+            "en": "YouTube subscribers"
+        }
+    },
+    {
+        "name": "TikTok",
+        "value": 5000,
+        "icon": "/img/social-tiktok.svg",
+        "url": "https://www.tiktok.com/@juanmeron",
+        "label": {
+            "es": "Seguidores en TikTok",
+            "en": "TikTok followers"
+        }
+    },
+    {
+        "name": "Udemy",
+        "value": 1200,
+        "icon": "/img/social-udemy.svg",
+        "url": "https://www.udemy.com/user/juan-delgado-salmeron/",
+        "label": {
+            "es": "Estudiantes en Udemy",
+            "en": "Udemy students"
+        }
+    }
+]

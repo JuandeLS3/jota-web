@@ -1,4 +1,4 @@
-const channelId = 'UC6yftoy-gz_YeL6Y89zr_PA';
+import { channelId } from '../lib/channel.mjs';
 const feed = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
 
 export default async function youtubeVideos(request) {

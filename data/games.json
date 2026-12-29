@@ -1,0 +1,52 @@
+[
+    {
+        "title": "Space Hopper",
+        "cover": "/img/games/space_hopper.png",
+        "description": {
+            "es": "Enfréntate al Cosmos en este juego de físicas 2D. Desbloquea niveles, supera obstáculos y mantente en la zona segura, Astronauta.",
+            "en": "Take on the cosmos in this 2D physics game. Unlock levels, overcome obstacles, and stay in the safe zone, Astronaut."
+        },
+        "tags": ["Android", "F2P"],
+        "links": [
+            { "label": "Google play", "url": "https://play.google.com/store/apps/details?id=com.jotadevs.spacehopper" }
+        ]
+    },
+    {
+        "title": "Proyecto Merón*",
+        "cover": "/img/games/proyecto_meron.jpg",
+        "description": {
+            "es": "Nombre en clave temporal de un ambicioso juego online cooperativo ambientado en una ciudad post-apocalíptica invadida por Zombies. Actualmente en desarrollo.",
+            "en": "Temporal code name for a ambitious cooperative online game set in a post-apocalyptic city overrun by zombies. Currently in development."
+        },
+        "tags": ["Mobile", "Online", "F2P", "2027"],
+        "links": [
+            { "label": "vídeos", "url": "https://www.youtube.com/playlist?list=PLIW3xuUlUq_4" }
+        ]
+    },
+    {
+        "title": "Turno de Noche",
+        "cover": "/img/games/turno_de_noche.jpg",
+        "description": {
+            "es": "Juego corto de terror desarrollado en 48 horas como parte de un reto. El proceso de desarrollo del juego se ha publicado en mi canal de YouTube.",
+            "en": "Short horror game developed in 48 hours as a challenge. The development of the game has been published on my YouTube channel."
+        },
+        "tags": ["Windows", "Unity"],
+        "links": [
+            { "label": "itch.io", "url": "https://juanmeron.itch.io/turno-de-noche" },
+            { "label": "vídeo", "url": "https://www.youtube.com/watch?v=4vh6WxrHbZ8" }
+        ]
+    },
+    {
+        "title": "Juan Meron's Stranger Things",
+        "cover": "/img/games/st.jpg",
+        "description": {
+            "es": "Un juego fan-made basado en la serie de Netflix «Stranger Things», desarrollado en 90 días.",
+            "en": "A fan-made game based on the Netflix series “Stranger Things,” developed in 90 days."
+        },
+        "tags": ["Windows", "Unity"],
+        "links": [
+            { "label": "itch.io", "url": "https://juanmeron.itch.io/stranger-things-game" },
+            { "label": "vídeo", "url": "https://www.youtube.com/playlist?list=PLkNaLG7KC32bJEgGyZUjs5TAXSz3B3IqT" }
+        ]
+    }
+]

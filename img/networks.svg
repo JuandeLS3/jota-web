@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="discord" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M5 4Q7 3 9 2.8l.7 1.4q2.3-.3 4.6 0l.7-1.4Q17 3 19 4q4.4 6.1 4.3 13.5a21 21 0 0 1-6.7 3.4l-1.4-2.2 2.3-1.1-.6-.5a13 13 0 0 1-9.8 0l-.6.5 2.3 1.1-1.4 2.2a21 21 0 0 1-6.7-3.4Q.6 10.1 5 4Zm5.3 8.6a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0Zm7.4 0a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0Z"/>
+  </symbol>
+  <symbol id="youtube" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M4 4q8-1 16 0 3 .3 3.4 3.3a36 36 0 0 1 0 9.4Q23 19.7 20 20q-8 1-16 0-3-.3-3.4-3.3a36 36 0 0 1 0-9.4Q1 4.3 4 4Zm6 4v8l6.5-4Z"/>
+  </symbol>
+  <symbol id="itch" viewBox="0 0 24 24">
+    <path d="M4 2h16l4 5q0 4-4.8 1.5-2.4 2.5-4.8 0-2.4 2.5-4.8 0-2.4 2.5-4.8 0Q0 11 0 7Z"/>
+    <path fill-rule="evenodd" d="M2 10.5q1 .4 2.8-.4 2.4 1.4 4.8 0 2.4 1.4 4.8 0 2.4 1.4 4.8 0 1.8.8 2.8.4V20q0 2-2 2H4q-2 0-2-2Zm4 8q0-5.8 3-5.8l3 .6 3-.6q3 0 3 5.8 0 2-3-1h-2v-1h1.3L12 14l-2.3 2.5H11v1H9q-3 3-3 1Z"/>
+  </symbol>
+  <symbol id="tiktok" viewBox="0 0 24 24">
+    <path d="M13 1h4q.6 4.6 5.5 5.3v4a10 10 0 0 1-5.5-1.8V16a7.3 7.3 0 1 1-8-7.3v4.1a3.2 3.2 0 1 0 4 3.2Z"/>
+  </symbol>
+  <symbol id="x" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M1 2h6.8l5.5 7.3L19.6 2H22l-7.6 8.8L23 22h-6.8l-6-7.8L3.5 22H1l8-9.3Zm3.5 1.7L17 20.3h2.5L7 3.7Z"/>
+  </symbol>
+</svg>

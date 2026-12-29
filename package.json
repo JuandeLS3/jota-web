@@ -1,0 +1,8 @@
+{
+  "name": "juan-meron",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "11.1.15"
+  },
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}

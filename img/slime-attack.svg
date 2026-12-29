@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs>
+ <radialGradient id="sky"><stop stop-color="#aa79ff"/><stop offset="1" stop-color="#472779"/></radialGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#fff" opacity=".1"/></pattern>
+ <g id="slime" stroke="#1b1031" stroke-width="8" stroke-linejoin="round">
+ <path fill="#69ca10" d="M10 80V50H20V30H35V15H75V23H90V40H100V65H110V85H95V95H20V85Z"/>
+ <path fill="#bcff23" stroke="none" d="M15 70V52H24V33H39V19H71V27H85V43H95V69H78V79H33V70Z"/>
+ <path stroke="white" d="M31 46V37H45"/>
+ <path d="M50 46V62M77 46V62"/>
+ </g>
+ <path id="spark" fill="white" d="M0-15 4-4 14 0 4 4 0 15-4 4-14 0-4-4Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v450H0z"/><path fill="url(#grid)" d="M0 0h800v450H0z"/>
+<g fill="#fff" opacity=".08"><path d="M400 225 0 20V0H130ZM400 225 500 0H380ZM400 225 800 40V140ZM400 225 800 360V450ZM400 225 320 450H470ZM400 225 0 430V335Z"/></g>
+<use href="#slime" transform="translate(30 235) rotate(-12) scale(1.7)"/>
+<use href="#slime" transform="translate(677 59) rotate(21) scale(1.06)"/>
+<use href="#slime" transform="translate(765 289) scale(-1.4 1.4)"/>
+<g transform="rotate(-7 400 225)" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="1000" font-style="italic" font-size="108" stroke-linejoin="round" stroke="#1b1031" stroke-width="18" paint-order="stroke">
+<text x="400" y="215" fill="#c2ff35">SLIME</text><text x="400" y="311" fill="white">ATTACK</text></g>
+<use href="#spark" x="195" y="128"/><use href="#spark" x="585" y="89"/><use href="#spark" x="650" y="212"/><use href="#spark" x="290" y="383"/>
+</svg>
